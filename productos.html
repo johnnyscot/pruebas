@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - EL SPOT</title>
+  <link rel="stylesheet" href="productosSS.css">
+  <!-- Flaticon -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <h1 class="titulo">Nuestros Productos</h1>
+  </header>
+
+  <!-- BOTONES DE CATEGORÍAS -->
+  <div class="botones-categorias">
+    <button onclick="mostrarCategoria('desechables')">Desechables</button>
+    <button onclick="mostrarCategoria('equipos')">Equipos</button>
+    <button onclick="mostrarCategoria('vizzel')">Vizzel</button>
+    <button onclick="mostrarCategoria('liquidos')">Líquidos</button>
+    <button onclick="mostrarCategoria('pods')">Pods</button>
+  </div>
+
+  <!-- LISTADO DE PRODUCTOS -->
+  <main class="main-content">
+    <!-- Inserto tus categorías desde el txt -->
+    <!-- Categoría: Desechables -->
+    <div id="desechables" class="categoria">
+      <h2>DESECHABLES</h2>
+      <div class="productos">
+        <!-- Productos -->
+        <div class="producto"><img src="icymint.png"><div class="nombre">WAKA ICE BLAST ICY MINT</div><div class="precio">RD$ 350</div><button onclick="agregarAlCarrito('WAKA ICE BLAST ICY MINT',350)">Agregar</button></div>
+        <div class="producto"><img src="strawberrywa.png"><div class="nombre">WAKA ICE BLAST STRAWBERRY WATERMELON</div><div class="precio">RD$ 420</div><button onclick="agregarAlCarrito('WAKA STRAWBERRY WATERMELON',420)">Agregar</button></div>
+        <div class="producto"><img src="bluerazz.png"><div class="nombre">WAKA ICE BLAST BLUE RAZZ</div><div class="precio">RD$ 399</div><button onclick="agregarAlCarrito('WAKA BLUE RAZZ',399)">Agregar</button></div>
+        <div class="producto"><img src="watermelon.png"><div class="nombre">WAKA ICE BLAST WATERMELON CHILL</div><div class="precio">RD$ 380</div><button onclick="agregarAlCarrito('WAKA WATERMELON CHILL',380)">Agregar</button></div>
+        <div class="producto"><img src="sourapple.png"><div class="nombre">SWFT ICON GREEN APPLE</div><div class="precio">RD$ 360</div><button onclick="agregarAlCarrito('SWFT ICON GREEN APPLE',360)">Agregar</button></div>
+        <div class="producto"><img src="bluerazz.png"><div class="nombre">SWFT ICON BLUE RAZZ BERRY ICE</div><div class="precio">RD$ 390</div><button onclick="agregarAlCarrito('SWFT ICON BLUE RAZZ BERRY ICE',390)">Agregar</button></div>
+        <div class="producto"><img src="roll.png"><div class="nombre">SWFT ICON STRAWBERRY ROLL UP</div><div class="precio">RD$ 370</div><button onclick="agregarAlCarrito('SWFT ICON STRAWBERRY ROLL UP',370)">Agregar</button></div>
+        <div class="producto"><img src="papito.png"><div class="nombre">NOTA75 PAPITO</div><div class="precio">RD$ 400</div><button onclick="agregarAlCarrito('NOTA75 PAPITO',400)">Agregar</button></div>
+        <div class="producto"><img src="homgo.png"><div class="nombre">NOTA75 HONGUITO</div><div class="precio">RD$ 410</div><button onclick="agregarAlCarrito('NOTA75 HONGUITO',410)">Agregar</button></div>
+        <div class="producto"><img src="xtreme.png"><div class="nombre">NOTA75 BUBALOO XTREME ICE</div><div class="precio">RD$ 390</div><button onclick="agregarAlCarrito('NOTA75 BUBALOO XTREME ICE',390)">Agregar</button></div>
+        <div class="producto"><img src="42.png"><div class="nombre">NOTA75 LA 42</div><div class="precio">RD$ 420</div><button onclick="agregarAlCarrito('NOTA75 LA 42',420)">Agregar</button></div>
+        <div class="producto"><img src="16.png"><div class="nombre">IGET STRAWBERRY KIWI</div><div class="precio">RD$ 350</div><button onclick="agregarAlCarrito('IGET STRAWBERRY KIWI',350)">Agregar</button></div>
+        <div class="producto"><img src="15.png"><div class="nombre">IGET STRAWBERRY WATERMELON</div><div class="precio">RD$ 360</div><button onclick="agregarAlCarrito('IGET STRAWBERRY WATERMELON',360)">Agregar</button></div>
+        <div class="producto"><img src="1.png"><div class="nombre">IGET WATERMELON BLUEBERRY</div><div class="precio">RD$ 370</div><button onclick="agregarAlCarrito('IGET WATERMELON BLUEBERRY',370)">Agregar</button></div>
+        <div class="producto"><img src="7.png"><div class="nombre">IGET CHERRY POMEGRANATE</div><div class="precio">RD$ 375</div><button onclick="agregarAlCarrito('IGET CHERRY POMEGRANATE',375)">Agregar</button></div>
+        <div class="producto"><img src="20.png"><div class="nombre">IGET DOUBLE APPLE</div><div class="precio">RD$ 360</div><button onclick="agregarAlCarrito('IGET DOUBLE APPLE',360)">Agregar</button></div>
+        <div class="producto"><img src="8.png"><div class="nombre">IGET BLACKBERRY POMEGRANATE CHERRY ICE</div><div class="precio">RD$ 385</div><button onclick="agregarAlCarrito('IGET BLACKBERRY POMEGRANATE CHERRY ICE',385)">Agregar</button></div>
+      </div>
+    </div>
+ <!-- Categoría: Equipos -->
+<div class="categoria" id="equipos">
+  <h2>EQUIPOS</h2>
+  <div class="productos">
+    <div class="producto"><img src="pava.png"><div class="nombre">PAVA HORIZ ULTRA</div><div class="precio">RD$ 950</div><button onclick="agregarAlCarrito('PAVA HORIZ ULTRA',950)">Agregar</button></div>
+    <div class="producto"><img src="vmatei2.png"><div class="nombre">VMATE I2</div><div class="precio">RD$ 1100</div><button onclick="agregarAlCarrito('VMATE I2',1100)">Agregar</button></div>
+    <div class="producto"><img src="SONDERU.png"><div class="nombre">SONDER U</div><div class="precio">RD$ 990</div><button onclick="agregarAlCarrito('SONDER U',990)">Agregar</button></div>
+  </div>
+</div>
+
+    <!-- Categoría: Vizzel -->
+<div class="categoria" id="vizzel">
+  <h2>VIZZEL</h2>
+  <div class="productos">
+    <div class="producto"><img src="viblue.png"><div class="nombre">BLUE RAZZ PEACH ICE</div><div class="precio">RD$ 360</div><button onclick="agregarAlCarrito('BLUE RAZZ PEACH ICE',360)">Agregar</button></div>
+    <div class="producto"><img src="viclear.png"><div class="nombre">CLEAR</div><div class="precio">RD$ 350</div><button onclick="agregarAlCarrito('CLEAR',350)">Agregar</button></div>
+    <div class="producto"><img src="vipeach.png"><div class="nombre">PEACH ICE</div><div class="precio">RD$ 370</div><button onclick="agregarAlCarrito('PEACH ICE',370)">Agregar</button></div>
+    <div class="producto"><img src="vicoco.png"><div class="nombre">COCONUT AQUA</div><div class="precio">RD$ 380</div><button onclick="agregarAlCarrito('COCONUT AQUA',380)">Agregar</button></div>
+    <div class="producto"><img src="vimango.png"><div class="nombre">MANGO PINEAPPLE</div><div class="precio">RD$ 375</div><button onclick="agregarAlCarrito('MANGO PINEAPPLE',375)">Agregar</button></div>
+    <div class="producto"><img src="vikiwi.png"><div class="nombre">KIWI PASSIONFRUIT GUAVA</div><div class="precio">RD$ 390</div><button onclick="agregarAlCarrito('KIWI PASSIONFRUIT GUAVA',390)">Agregar</button></div>
+    <div class="producto"><img src="vigrap.png"><div class="nombre">GRAPE ICE</div><div class="precio">RD$ 360</div><button onclick="agregarAlCarrito('GRAPE ICE',360)">Agregar</button></div>
+    <div class="producto"><img src="viwa.png"><div class="nombre">STRAWBERRY WATERMELON</div><div class="precio">RD$ 370</div><button onclick="agregarAlCarrito('STRAWBERRY WATERMELON',370)">Agregar</button></div>
+    <div class="producto"><img src="viblug.png"><div class="nombre">BUBBLEGUM</div><div class="precio">RD$ 350</div><button onclick="agregarAlCarrito('BUBBLEGUM',350)">Agregar</button></div>
+  </div>
+</div>
+
+    <!-- Categoría: Líquidos -->
+<div class="categoria" id="liquidos">
+  <h2>LIQUIDOS</h2>
+  <div class="productos">
+    <div class="producto"><img src="hqdsky.png"><div class="nombre">HQD ICY MINT</div><div class="precio">RD$ 250</div><button onclick="agregarAlCarrito('HQD ICY MINT',250)">Agregar</button></div>
+    <div class="producto"><img src="hqdstraw.png"><div class="nombre">HQD STRAWBERRY BANANA</div><div class="precio">RD$ 260</div><button onclick="agregarAlCarrito('HQD STRAWBERRY BANANA',260)">Agregar</button></div>
+    <div class="producto"><img src="hqdblack.png"><div class="nombre">HQD BLACK ICE</div><div class="precio">RD$ 270</div><button onclick="agregarAlCarrito('HQD BLACK ICE',270)">Agregar</button></div>
+    <div class="producto"><img src="hqdsky.png"><div class="nombre">HQD SKY MINT</div><div class="precio">RD$ 250</div><button onclick="agregarAlCarrito('HQD SKY MINT',250)">Agregar</button></div>
+    <div class="producto"><img src="notacabra.png"><div class="nombre">NOTA75 LA CABRA</div><div class="precio">RD$ 320</div><button onclick="agregarAlCarrito('NOTA75 LA CABRA',320)">Agregar</button></div>
+    <div class="producto"><img src="notauva.png"><div class="nombre">NOTA75 UVA BOMBON</div><div class="precio">RD$ 330</div><button onclick="agregarAlCarrito('NOTA75 UVA BOMBON',330)">Agregar</button></div>
+    <div class="producto"><img src="notasinga.png"><div class="nombre">NOTA75 SINGAPUR</div><div class="precio">RD$ 340</div><button onclick="agregarAlCarrito('NOTA75 SINGAPUR',340)">Agregar</button></div>
+    <div class="producto"><img src="notabubaloo.png"><div class="nombre">NOTA75 BUBALU XTREME ICE</div><div class="precio">RD$ 330</div><button onclick="agregarAlCarrito('NOTA75 BUBALU XTREME ICE',330)">Agregar</button></div>
+    <div class="producto"><img src="notaformu.png"><div class="nombre">NOTA75 LA FORMULA</div><div class="precio">RD$ 350</div><button onclick="agregarAlCarrito('NOTA75 LA FORMULA',350)">Agregar</button></div>
+    <div class="producto"><img src="notapablo.png"><div class="nombre">NOTA75 PABLO ESCOBAR</div><div class="precio">RD$ 360</div><button onclick="agregarAlCarrito('NOTA75 PABLO ESCOBAR',360)">Agregar</button></div>
+    <div class="producto"><img src="notapera.png"><div class="nombre">NOTA75 PEAR PEACH ICE</div><div class="precio">RD$ 340</div><button onclick="agregarAlCarrito('NOTA75 PEAR PEACH ICE',340)">Agregar</button></div>
+    <div class="producto"><img src="notagum.png"><div class="nombre">NOTA75 BANANAGUM</div><div class="precio">RD$ 330</div><button onclick="agregarAlCarrito('NOTA75 BANANAGUM',330)">Agregar</button></div>
+    <div class="producto"><img src="notachapo.png"><div class="nombre">NOTA75 CHAPO GUZMAN</div><div class="precio">RD$ 370</div><button onclick="agregarAlCarrito('NOTA75 CHAPO GUZMAN',370)">Agregar</button></div>
+    <div class="producto"><img src="notaminty.png"><div class="nombre">NOTA75 MINTY LEMON ICE</div><div class="precio">RD$ 320</div><button onclick="agregarAlCarrito('NOTA75 MINTY LEMON ICE',320)">Agregar</button></div>
+    <div class="producto"><img src="bettaice809.png"><div class="nombre">BETTA ICE 809</div><div class="precio">RD$ 310</div><button onclick="agregarAlCarrito('BETTA ICE 809',310)">Agregar</button></div>
+    <div class="producto"><img src="univerneptuno.png"><div class="nombre">UNIVERSALT NEPTUNO</div><div class="precio">RD$ 300</div><button onclick="agregarAlCarrito('UNIVERSALT NEPTUNO',300)">Agregar</button></div>
+    <div class="producto"><img src="univermercurio.png"><div class="nombre">UNIVERSALT MERCURIO</div><div class="precio">RD$ 320</div><button onclick="agregarAlCarrito('UNIVERSALT MERCURIO',320)">Agregar</button></div>
+    <div class="producto"><img src="univermarte.png"><div class="nombre">UNIVERSALT MARTE</div><div class="precio">RD$ 330</div><button onclick="agregarAlCarrito('UNIVERSALT MARTE',330)">Agregar</button></div>
+    <div class="producto"><img src="VRKjaraka.png"><div class="nombre">VRK KIWI JARAKA</div><div class="precio">RD$ 340</div><button onclick="agregarAlCarrito('VRK KIWI JARAKA',340)">Agregar</button></div>
+  </div>
+</div>
+
+<!-- Categoría: Pods -->
+<div class="categoria" id="pods">
+  <h2>PODS</h2>
+  <div class="productos">
+    <div class="producto"><img src="podq.png"><div class="nombre">POD SONDER Q</div><div class="precio">RD$ 250</div><button onclick="agregarAlCarrito('POD SONDER Q',250)">Agregar</button></div>
+    <div class="producto"><img src="podu.png"><div class="nombre">POD SONDER U</div><div class="precio">RD$ 260</div><button onclick="agregarAlCarrito('POD SONDER U',260)">Agregar</button></div>
+     <div class="producto"><img src="podsvmate.png"><div class="nombre">POD VMATE</div><div class="precio">RD$ 270</div><button onclick="agregarAlCarrito('POD VMATE',270)">Agregar</button></div>
+    <div class="producto"><img src="smok.png"><div class="nombre">POD ZREX</div><div class="precio">RD$ 270</div><button onclick="agregarAlCarrito('POD ZREX',270)">Agregar</button></div></div>
+  </div>
+</div>
+  </main>
+
+
+
+
+
+  <!-- CARRITO -->
+  <div id="carrito-modal" class="carrito-modal">
+    <div class="carrito-contenido">
+      <h2>Tu Carrito</h2>
+      <ul id="carrito-lista"></ul>
+      <p id="carrito-total">Total: RD$0</p>
+      <button onclick="sendWhatsApp()" class="btn-whatsapp">
+        <i class="fi fi-rr-paper-plane"></i> Ordenar por WhatsApp
+      </button>
+      <button onclick="ocultarCarrito()" class="btn-cerrar">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- NAV INFERIOR -->
+  <nav class="bottom-nav">
+    <button onclick="window.location.href='index.html'">
+      <i class="fi fi-rr-home"></i>
+      <span>Inicio</span>
+    </button>
+    <button onclick="mostrarCategoria('desechables')">
+      <i class="fi fi-rr-apps"></i>
+      <span>Categorías</span>
+    </button>
+    <button onclick="mostrarCarrito()">
+      <i class="fi fi-rr-shopping-cart"></i>
+      <span>Carrito</span>
+      <span id="cart-badge" class="cart-badge">0</span>
+    </button>
+  </nav>
+
+  <script src="productosJS.js"></script>
+</body>
+</html>
